@@ -1,0 +1,72 @@
+{
+  "owner": {
+    "ambil": {
+      "alias": ["getgroup", "grab"],
+      "description": "Mengambil ID grup dari link WhatsApp dan mengaktifkan bot di grup tersebut",
+      "usage": "ambil, <link_grup> atau .ambil <link_grup>",
+      "category": "owner"
+    }
+  },
+  "admin": {
+    "addsaldo": {
+      "alias": ["add"],
+      "description": "Tambah saldo dengan bukti gambar transaksi (hanya admin grup terdaftar)",
+      "usage": "Kirim gambar dengan caption: add atau add <nominal>",
+      "category": "admin"
+    },
+    "saldo": {
+      "alias": ["ceksaldo", "balance", "bal"],
+      "description": "Lihat total saldo, 5 transaksi terakhir, ringkasan hari ini",
+      "usage": "saldo atau .saldo",
+      "category": "admin"
+    },
+    "minsaldo": {
+      "alias": ["min"],
+      "description": "Catat pengeluaran / kurang saldo",
+      "usage": "min <nominal> atau kirim gambar bukti dengan caption: min",
+      "category": "admin"
+    },
+    "rekap": {
+      "alias": ["recap"],
+      "description": "Rekap transaksi harian/mingguan/bulanan",
+      "usage": "rekap / rekap minggu / rekap bulan",
+      "category": "admin"
+    },
+    "out": {
+      "alias": ["keluar", "pengeluaran"],
+      "description": "Catat pengeluaran operasional dengan keterangan",
+      "usage": "out <nominal> <keterangan> atau kirim gambar + caption: out",
+      "category": "admin"
+    },
+    "split": {
+      "alias": ["bagi", "bagihasil"],
+      "description": "Hitung bagi hasil saldo rata untuk semua admin grup (Minggu only)",
+      "usage": "split atau .split",
+      "category": "admin"
+    },
+    "riwayat": {
+      "alias": ["history", "log"],
+      "description": "Lihat riwayat transaksi lengkap",
+      "usage": "riwayat / riwayat 10 / riwayat semua",
+      "category": "admin"
+    },
+    "hapus": {
+      "alias": ["delete", "del"],
+      "description": "Hapus/koreksi transaksi yang salah",
+      "usage": "hapus <id> (lihat ID di riwayat)",
+      "category": "admin"
+    },
+    "note": {
+      "alias": ["catatan", "memo"],
+      "description": "Catatan bisnis bersama",
+      "usage": "note <isi> / note / note hapus <nomor> / note clear",
+      "category": "admin"
+    },
+    "export": {
+      "alias": ["laporan", "report"],
+      "description": "Export laporan transaksi lengkap",
+      "usage": "export / export bulan / export minggu / export hari",
+      "category": "admin"
+    }
+  }
+}
